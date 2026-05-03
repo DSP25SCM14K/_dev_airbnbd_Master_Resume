@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar portfolio focused on production AI systems, LLM applications, RAG, full-stack engineering, cloud microservices, observability, and reliable product delivery."
+    />
+    <title>Dev Kumar | AI Product Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="signal-field" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#systems">Systems</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">LLM systems / Full stack / Cloud microservices / Observability</p>
+            <h1>
+              I build AI products that are
+              <span id="dynamicText" class="dynamic-text">observable in production.</span>
+            </h1>
+            <p class="hero-lede">
+              Software engineer building production agents, RAG workflows, typed APIs, full-stack product surfaces, and
+              cloud-native services. I like the engineering layer where a promising model becomes a reliable experience:
+              grounded, evaluated, monitored, and fast enough for real users.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <div class="system-console reveal" aria-label="Production AI console">
+            <div class="console-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="console-body">
+              <div class="console-row active">
+                <span>agent</span>
+                <strong>tool-use, structured outputs, workflow state</strong>
+              </div>
+              <div class="console-row">
+                <span>retrieval</span>
+                <strong>embeddings, pgvector, citations, grounding</strong>
+              </div>
+              <div class="console-row">
+                <span>serve</span>
+                <strong>FastAPI, React, Node, Spring Boot</strong>
+              </div>
+              <div class="console-row">
+                <span>quality</span>
+                <strong>eval harnesses, contract tests, CI/CD</strong>
+              </div>
+              <div class="console-row">
+                <span>operate</span>
+                <strong>OpenTelemetry, logs, metrics, incident review</strong>
+              </div>
+            </div>
+            <div class="quality-panel">
+              <span>release confidence</span>
+              <div class="meter"><i></i></div>
+              <strong>grounded, measured, ready to ship</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Impact highlights">
+        <div class="metric">
+          <strong>60%</strong>
+          <span>manual screening cut</span>
+        </div>
+        <div class="metric">
+          <strong>99.9%</strong>
+          <span>AI workflow uptime</span>
+        </div>
+        <div class="metric">
+          <strong>500K+</strong>
+          <span>monthly users served</span>
+        </div>
+        <div class="metric">
+          <strong>2 days</strong>
+          <span>release cycle achieved</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Engineering loop</p>
+            <h2>From ambiguous workflow to shipped AI system</h2>
+            <p>
+              The part of engineering I keep returning to is the full loop: turn messy product behavior into a typed
+              domain model, connect tools and retrieval, evaluate the outputs, ship through a reliable service boundary,
+              and keep watching the system after launch.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="system-diagram" viewBox="0 0 1180 560" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">Production AI system architecture</title>
+              <desc id="diagramDesc">
+                Diagram showing product workflows flowing through domain modeling, agent orchestration, retrieval,
+                evaluation, APIs, observability, and product delivery.
+              </desc>
+              <defs>
+                <linearGradient id="mainFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#30d7d2" />
+                  <stop offset="44%" stop-color="#f7c948" />
+                  <stop offset="100%" stop-color="#ff6f91" />
+                </linearGradient>
+                <filter id="softGlow">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-line" d="M220 268 C260 228, 300 202, 344 196" />
+              <path class="flow-line" d="M522 216 C554 238, 582 266, 610 298" />
+              <path class="flow-line" d="M814 308 C848 284, 878 260, 912 236" />
+              <path class="branch-line" d="M684 194 C724 126, 802 110, 866 132" />
+              <path class="branch-line alt" d="M926 312 C874 420, 716 454, 574 416" />
+
+              <g class="node cyan" transform="translate(50 206)">
+                <rect width="170" height="132" rx="8" />
+                <text x="85" y="52" text-anchor="middle">Workflow</text>
+                <text x="85" y="84" text-anchor="middle">users | tasks</text>
+              </g>
+
+              <g class="node yellow" transform="translate(344 130)">
+                <rect width="178" height="132" rx="8" />
+                <text x="89" y="52" text-anchor="middle">Domain</text>
+                <text x="89" y="84" text-anchor="middle">schemas | APIs</text>
+              </g>
+
+              <g class="node green" transform="translate(610 232)">
+                <rect width="204" height="142" rx="8" />
+                <text x="102" y="54" text-anchor="middle">AI core</text>
+                <text x="102" y="86" text-anchor="middle">tools | RAG</text>
+              </g>
+
+              <g class="node pink" transform="translate(912 152)">
+                <rect width="220" height="142" rx="8" />
+                <text x="110" y="54" text-anchor="middle">Product</text>
+                <text x="110" y="86" text-anchor="middle">React | mobile</text>
+              </g>
+
+              <g class="node blue" transform="translate(866 76)">
+                <rect width="220" height="112" rx="8" />
+                <text x="110" y="44" text-anchor="middle">Evaluation</text>
+                <text x="110" y="74" text-anchor="middle">tests | metrics</text>
+              </g>
+
+              <g class="note" transform="translate(274 384)">
+                <rect width="392" height="104" rx="8" />
+                <text class="note-title" x="24" y="33">WORK I KEEP CHOOSING</text>
+                <text class="note-line" x="24" y="61">make AI useful enough</text>
+                <text class="note-line" x="24" y="84">to trust after launch</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="craft-grid">
+            <article class="craft-card reveal">
+              <span class="craft-index">01</span>
+              <h3>Model the workflow</h3>
+              <p>
+                I like turning ambiguous product operations into typed entities, service contracts, and state machines
+                that both people and software can reason about.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">02</span>
+              <h3>Ground the model</h3>
+              <p>
+                RAG, embeddings, structured outputs, and tool-calling are most useful when they have retrieval
+                boundaries, validation, and clear failure modes.
+              </p>
+            </article>
+            <article class="craft-card reveal">
+              <span class="craft-index">03</span>
+              <h3>Operate the system</h3>
+              <p>
+                I care about p95 latency, uptime, observability, on-call habits, and incident reviews because they turn
+                clever demos into dependable products.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Professional experience</p>
+            <h2>Production AI, full-stack delivery, and reliable cloud services</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Mar 2025 - Present</span>
+                <strong>Sprouts AI</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Built a production AI hiring agent in Python/FastAPI integrating OpenAI Responses API, Greenhouse
+                    ATS, and calendar APIs, orchestrating embedding-based candidate matching workflows that lifted
+                    recommendation accuracy 35% and cut manual recruiter screening 60%.
+                  </li>
+                  <li>
+                    Designed agentic workflows with structured outputs (Pydantic / JSON Schema), tool-use, RAG over a
+                    pgvector store, and grounded retrieval, sustaining sub-800ms p95 latency at 99.9% uptime across 1K+
+                    daily queries.
+                  </li>
+                  <li>
+                    Instrumented end-to-end observability with OpenTelemetry, structured logging, and per-prompt-version
+                    metrics; participated in on-call rotation and led incident reviews to drive operational maturity.
+                  </li>
+                  <li>
+                    Partnered with Product, Design, and ML stakeholders to translate ambiguous business workflows into
+                    typed domain models, evaluation harnesses, and shipped features end-to-end.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <strong>Resilience Inc</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer</h3>
+                <p class="location">Chicago, IL</p>
+                <ul>
+                  <li>
+                    Redesigned mylearningtools.org as a full-stack React + Node.js application serving 500K+ monthly
+                    users, reducing page load time 30% and shipping ML-based personalization features that lifted
+                    student engagement 40%.
+                  </li>
+                  <li>
+                    Designed and ran a user/session-randomized A/B test on the learning-tools page, varying
+                    activity-card placement, visual hierarchy, and CTA copy, with click-through to activity as primary
+                    metric and bounce rate as guardrail; treatment shipped after a positive engagement lift on mobile.
+                  </li>
+                  <li>
+                    Built the Selena React Native app for social-emotional learning with cross-functional product,
+                    design, and engineering partners, modeling content lifecycle, learner state, and assessment entities
+                    into typed schemas consumed by both UI and backend.
+                  </li>
+                  <li>
+                    Hardened backend services with JWT/OAuth2, contract tests, and Prometheus/Grafana observability;
+                    drove CI/CD on Docker/Kubernetes that cut release cycles from 2 weeks to 2 days and production
+                    incidents 45%.
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <strong>Tata Steel</strong>
+              </div>
+              <div class="timeline-content">
+                <h3>Software Engineer / IT Project Manager</h3>
+                <ul>
+                  <li>
+                    Architected high-availability cloud-native microservices in Java/Spring Boot serving 40K+ users at
+                    99.99% uptime and 40% faster API response times across 5+ enterprise business domains.
+                  </li>
+                  <li>
+                    Digitized enterprise Learning & Development, training, and operational workflows by shipping Android
+                    and web applications on the MEAN stack with Java microservices, cutting manual processing time 60%.
+                  </li>
+                  <li>
+                    Led a 12-person cross-functional team across full SDLC: code reviews, automated testing, Git-based
+                    CI/CD, ServiceNow ticketing, and Agile/ITIL change management, cutting production incidents 50% and
+                    mentoring engineers on distributed-systems patterns.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Selected projects</p>
+            <h2>Systems, products, and experiments with clear source links</h2>
+            <p>
+              Demo and source-code links are separated wherever a live demo exists.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card featured reveal">
+              <h3>AskMyStore</h3>
+              <p>
+                Full-stack RAG application that ingests semi-structured catalog data, embeds it into a vector store, and
+                serves grounded LLM answers with citations through a Python/FastAPI backend and React UI.
+              </p>
+              <div class="tags">
+                <span>RAG</span>
+                <span>FastAPI</span>
+                <span>React</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>TradeSentinel</h3>
+              <p>
+                Market-aware trading dashboard focused on signal visibility, portfolio state, and practical decision
+                support for active monitoring workflows.
+              </p>
+              <div class="tags">
+                <span>Dashboard</span>
+                <span>Signals</span>
+                <span>Product UI</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>LangChain Chat with Search</h3>
+              <p>
+                LLM application combining search and conversational retrieval, useful for testing context assembly,
+                answer quality, and tool-backed chat workflows.
+              </p>
+              <div class="tags">
+                <span>LLM</span>
+                <span>Search</span>
+                <span>Retrieval</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Real-Time Stock Market Analysis Pipeline</h3>
+              <p>
+                Streaming analytics pipeline for market tick data using Python and PySpark, with statistical analysis
+                and real-time signal generation.
+              </p>
+              <div class="tags">
+                <span>Python</span>
+                <span>PySpark</span>
+                <span>Streaming</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>STRANGERS</h3>
+              <p>
+                Social interaction application showing full-stack product thinking around user flows, state, and
+                experience design.
+              </p>
+              <div class="tags">
+                <span>Full stack</span>
+                <span>Social</span>
+                <span>Product</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Pitch Perfect</h3>
+              <p>
+                iOS app for recording and transforming voice playback, reflecting mobile UI, audio handling, and
+                interaction design fundamentals.
+              </p>
+              <div class="tags">
+                <span>iOS</span>
+                <span>Audio</span>
+                <span>Mobile</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>
+                Low-latency market data feed handler that demonstrates structured protocol parsing, event handling, and
+                performance-aware systems work.
+              </p>
+              <div class="tags">
+                <span>C++</span>
+                <span>Market data</span>
+                <span>Performance</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Experimental Operating System</h3>
+              <p>
+                OS implementation focused on process, memory, and systems fundamentals that support deeper debugging
+                and production reasoning.
+              </p>
+              <div class="tags">
+                <span>OS</span>
+                <span>C</span>
+                <span>Systems</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Character Device Driver</h3>
+              <p>
+                Linux driver project demonstrating interface discipline, low-level debugging, and careful boundary
+                design.
+              </p>
+              <div class="tags">
+                <span>Linux</span>
+                <span>Driver</span>
+                <span>C</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>16-Bit RISC Processor</h3>
+              <p>
+                Hardware lab project implementing processor fundamentals, instruction flow, and architecture-level
+                thinking.
+              </p>
+              <div class="tags">
+                <span>Hardware</span>
+                <span>RISC</span>
+                <span>Architecture</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Publication</p>
+            <h2>Recommendation systems research that still informs the engineering</h2>
+            <p>
+              The IEEE paper compared collaborative, content-based, and hybrid recommendation models with feature
+              engineering and improved error functions. That foundation shows up in retrieval quality, ranking, matching,
+              and model evaluation work.
+            </p>
+          </div>
+          <div class="research-card reveal">
+            <h3>A Comparative Study of Movie Recommendation Systems</h3>
+            <p>
+              Focused on feature engineering, model comparison, and evaluation across multiple recommendation
+              approaches.
+            </p>
+            <div class="project-links">
+              <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+              <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source code</a>
+              <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Dev Kumar</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
